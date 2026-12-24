@@ -19,3 +19,7 @@ npx skills add gwevans/skills --skill deslop-ui
 
 > Note: the source repo does not include a licence file, so the skill itself
 > is not copied here — install it from the source above.
+
+## Saved resources
+
+- Pricing: https://github.com/topics/pricing
