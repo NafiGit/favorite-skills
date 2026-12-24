@@ -48,6 +48,14 @@ Verified on GitHub on 25 Dec 2026. Star counts are from that date.
 - [machina-exm/machinas-ugc-studio](https://github.com/machina-exm/machinas-ugc-studio) — 304 stars. Local AI UGC production studio plus four agent skills: teardown, reference-to-prompt, scriptwriter and montage.
 - [flowith-ai/ai-ugc-ad-kit](https://github.com/flowith-ai/ai-ugc-ad-kit) — 17 stars, kept for verified diversity rather than popularity: 200 fictional AI characters (100 men, 100 women) with a structured heritage field covering Korean, Japanese, Chinese, Mexican, Filipino, African-American, Thai, Brazilian, Tamil, Punjabi Sikh, Bengali, Indian, Lebanese, Egyptian, Iranian and many more, plus 1,000 shot-ready UGC prompts.
 
+### Language-learning UGC prompts
+
+Verified 25 Dec 2026. No dedicated high-star language-learning UGC prompt repo exists on GitHub; these are the closest verified sources, kept with honest star counts.
+
+- [cliprise/awesome-ai-ugc-video-prompts](https://github.com/cliprise/awesome-ai-ugc-video-prompts) — 61 stars, no licence file. Creator-style UGC formula: hook in 1-3s, relatable problem, product appears early, one demo, believable outcome, natural CTA. Adapt the app-demo / educational UGC angles for a language app.
+- [cliprise/awesome-ai-app-promo-video-prompts](https://github.com/cliprise/awesome-ai-app-promo-video-prompts) — 3 stars, no licence file. Only repo found with an explicit Language app prompt: 8-second vertical, problem is forgetting vocabulary, demo is flashcard + pronunciation + streak cards, bright friendly style, no fake fluency guarantee or unreadable text. Generic, use as a skeleton only.
+- [SpyUGC language-learning examples](https://spyugc.ai/examples/language-learning-apps) and [Gummble Airlearn ads](https://gummbleads.com/products/airlearn/) — not GitHub skills, but verified example libraries. Airlearn's winning format is "app talks back" (27% of 294 tracked ads, median 14s, app reveal ~2.7s): creator struggles with pronunciation, app tutor answers/corrects, creator reacts, soft CTA.
+
 ## Saved resources
 
 - Pricing: https://github.com/topics/pricing
