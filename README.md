@@ -20,6 +20,21 @@ npx skills add gwevans/skills --skill deslop-ui
 > Note: the source repo does not include a licence file, so the skill itself
 > is not copied here — install it from the source above.
 
+## UGC and AI video prompt skills
+
+Verified on GitHub on 25 Dec 2026. Star counts are from that date.
+
+- [ai-boost/awesome-image-video-prompts](https://github.com/ai-boost/awesome-image-video-prompts) — 3,756 stars. Copy-ready prompts for leading AI video and image models, each with its real output and source, including selfie and talking-head UGC-style prompts.
+- [ZeroLu/awesome-seedance](https://github.com/ZeroLu/awesome-seedance) — 2,943 stars, MIT. Seedance 2.0 prompt collection covering cinematic film, anime, UGC, social media, memes and advertising.
+- [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) — 2,923 stars. 1,000+ evidence-led Seedance cases, copy-ready templates including a Realism and UGC category, and a Skills section.
+- [YouMind-OpenLab/awesome-seedance-2-prompts](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) — 2,315 stars. 2,000+ curated Seedance 2.0 prompts across cinematic, anime, UGC, ads and meme styles, with character-consistency guidance.
+- [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts) — 1,586 stars. Curated Muse Image and Muse Video prompts with visual previews and structured data, including 44 selfie-vlog videos.
+- [AKCodez/higgsfield-claude-skills](https://github.com/AKCodez/higgsfield-claude-skills) — 541 stars. 19 Claude Code skills for Higgsfield AI, Seedance video creation and full UGC ad pipelines, including testimonial-style creators.
+- [Anil-matcha/Open-AI-UGC](https://github.com/Anil-matcha/Open-AI-UGC) — 518 stars, MIT. Open-source AI UGC video-ad generator with realistic AI actors using Veo, Seedance and other video models.
+- [SupercmoHQ/superCMO-skills](https://github.com/SupercmoHQ/superCMO-skills) — 391 stars, Apache-2.0. Agent skills for end-to-end marketing campaigns, including UGC videos, ad videos and product photography.
+- [machina-exm/machinas-ugc-studio](https://github.com/machina-exm/machinas-ugc-studio) — 304 stars. Local AI UGC production studio plus four agent skills: teardown, reference-to-prompt, scriptwriter and montage.
+- [flowith-ai/ai-ugc-ad-kit](https://github.com/flowith-ai/ai-ugc-ad-kit) — 17 stars, kept for verified diversity rather than popularity: 200 fictional AI characters (100 men, 100 women) with a structured heritage field covering Korean, Japanese, Chinese, Mexican, Filipino, African-American, Thai, Brazilian, Tamil, Punjabi Sikh, Bengali, Indian, Lebanese, Egyptian, Iranian and many more, plus 1,000 shot-ready UGC prompts.
+
 ## Saved resources
 
 - Pricing: https://github.com/topics/pricing
