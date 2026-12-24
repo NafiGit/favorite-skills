@@ -20,6 +20,19 @@ npx skills add gwevans/skills --skill deslop-ui
 > Note: the source repo does not include a licence file, so the skill itself
 > is not copied here — install it from the source above.
 
+### paywall-expert
+
+Claude Code skill for paywall and pricing decisions for subscription apps: ship, hold or roll back, judged on net revenue per user, with scripted break-even, sample-size and significance math. Commands include audit, test, price, compare, next, apple, build and log. 1,033 stars, MIT, verified 25 Dec 2026.
+
+- Source: https://github.com/adaptyteam/paywall-expert
+- Author: [@adaptyteam](https://github.com/adaptyteam)
+
+Install:
+
+```bash
+npx skills add adaptyteam/paywall-expert
+```
+
 ## UGC and AI video prompt skills
 
 Verified on GitHub on 25 Dec 2026. Star counts are from that date.
